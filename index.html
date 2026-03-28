@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>FindMyICP — WhatsApp Intelligence for Growth Teams</title>
+    <meta name="description" content="Discover WhatsApp communities, monitor group conversations with AI, detect buying signals, and run personalised outreach — all from one dashboard. Join the waitlist."/>
+    <meta property="og:title" content="Your next 100 customers are already talking on WhatsApp. You're just not listening."/>
+    <meta property="og:description" content="FindMyICP is the first WhatsApp Intelligence Platform. AI-powered community discovery, group monitoring, buying signal detection, and outbound campaigns for growth teams in India."/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="https://findmyicp.com"/>
+    <link rel="canonical" href="https://findmyicp.com"/>
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;800;900&family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        emerald: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            200: '#a7f3d0',
+                            300: '#6ee7b7',
+                            400: '#34d399',
+                            500: '#10b981',
+                            600: '#0D7C66',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                            950: '#022c22',
+                        },
+                        neutral: {
+                            950: '#0A0A0A',
+                        }
+                    },
+                    fontFamily: {
+                        "headline": ["Epilogue", "sans-serif"],
+                        "body": ["DM Sans", "sans-serif"],
+                        "label": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+            display: inline-block;
+        }
+        body {
+            background-color: #0A0A0A;
+            color: #FFFFFF;
+            font-family: 'DM Sans', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .mockup-container {
+            background-color: #141414;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-neutral-950 text-white selection:bg-emerald-500/30">
+
+<!-- ============================================ -->
+<!-- SECTION 1: NAVIGATION                        -->
+<!-- ============================================ -->
+<nav class="bg-[#0A0A0A] border-b border-neutral-800 sticky top-0 z-50">
+    <div class="flex justify-between items-center px-8 py-6 w-full max-w-screen-2xl mx-auto">
+        <div class="text-2xl font-black uppercase tracking-tighter text-white font-headline">
+            FindMyICP
+        </div>
+        <button onclick="document.getElementById('waitlist').scrollIntoView({behavior:'smooth'})" class="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2.5 font-bold transition-all active:scale-95 duration-150 ease-in-out rounded-[4px]">Join the Waitlist</button>
+    </div>
+</nav>
+
+<!-- ============================================ -->
+<!-- SECTION 2: HERO                              -->
+<!-- ============================================ -->
+<section class="max-w-screen-2xl mx-auto px-8 pt-20 pb-32 grid grid-cols-1 lg:grid-cols-10 gap-16 items-center">
+    <!-- Left Column (60%) -->
+    <div class="lg:col-span-6 flex flex-col items-start text-left">
+        <div class="inline-flex items-center px-3 py-1 border border-emerald-800 bg-emerald-950/30 rounded-full mb-8">
+            <span class="text-emerald-600 font-label text-xs font-bold uppercase tracking-widest">WhatsApp Intelligence Platform</span>
+        </div>
+        <h1 class="font-headline text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.05] mb-8">
+            <span class="block text-white">Your next 100 customers are already talking on WhatsApp.</span>
+            <span class="block text-neutral-500">You are just not listening.</span>
+        </h1>
+        <p class="font-body text-xl text-[#A0A0A0] max-w-2xl mb-12 leading-relaxed">
+            FindMyICP discovers WhatsApp communities where your buyers talk, monitors every conversation with AI, and surfaces buying signals — so you show up at the right moment.
+        </p>
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-8 mb-10">
+            <button onclick="document.getElementById('waitlist').scrollIntoView({behavior:'smooth'})" class="bg-emerald-600 hover:bg-emerald-700 text-white px-10 py-5 font-bold text-lg rounded-[4px] transition-all active:scale-95">
+                Join the Waitlist
+            </button>
+            <a class="group flex items-center gap-2 text-white font-bold text-lg hover:text-emerald-400 transition-colors" href="#how-it-works">
+                See How It Works
+                <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+            </a>
+        </div>
+        <div class="flex items-center gap-2 font-label text-sm text-neutral-500 uppercase tracking-wider">
+            <span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+            Be among the first 500. No spam. © 2026.
+        </div>
+    </div>
+    <!-- Right Column (40%) -->
+    <div class="lg:col-span-4 relative group">
+        <div class="absolute -inset-4 bg-emerald-500/5 rounded-xl blur-3xl group-hover:bg-emerald-500/10 transition-all duration-700"></div>
+        <div class="relative bg-neutral-900 border border-neutral-800 rounded-xl overflow-hidden shadow-2xl shadow-black/50 flex flex-col rotate-6 [mask-image:linear-gradient(to_right,black_85%,transparent)]">
+            <div class="border-b border-neutral-800 p-4 flex items-center justify-between bg-neutral-900/50">
+                <div class="flex gap-1.5">
+                    <div class="w-2.5 h-2.5 rounded-full bg-neutral-800"></div>
+                    <div class="w-2.5 h-2.5 rounded-full bg-neutral-800"></div>
+                    <div class="w-2.5 h-2.5 rounded-full bg-neutral-800"></div>
+                </div>
+                <div class="h-4 w-24 bg-neutral-800 rounded-full"></div>
+            </div>
+            <div class="p-6 flex-1 space-y-6">
+                <div class="flex items-center justify-between p-4 bg-neutral-950/50 border border-neutral-800 rounded-lg">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-neutral-800 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-neutral-500">groups</span>
+                        </div>
+                        <div>
+                            <div class="text-sm font-bold text-white">SaaS Founders Global</div>
+                            <div class="text-xs text-neutral-500">4,281 active members</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="flex h-2 w-2 rounded-full bg-emerald-500"></span>
+                        <span class="text-[10px] font-label text-emerald-500 font-bold uppercase tracking-wider">Active</span>
+                    </div>
+                </div>
+                <div class="relative transform translate-x-[-10%] sm:translate-x-[-20%] p-5 bg-emerald-950/40 border-2 border-emerald-500/30 rounded-lg shadow-xl">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-2">
+                            <span class="material-symbols-outlined text-emerald-500 text-lg" style="font-variation-settings: 'FILL' 1;">emergency_home</span>
+                            <span class="text-xs font-bold text-white uppercase tracking-widest font-label">Signal Detected</span>
+                        </div>
+                        <span class="text-[10px] text-neutral-400">Just now</span>
+                    </div>
+                    <p class="text-sm text-neutral-200 mb-4 font-medium italic">
+                        "Anyone here using a CRM for WhatsApp? Looking to switch today, current setup is failing..."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="h-8 w-8 rounded-full bg-neutral-700 flex items-center justify-center text-xs font-bold">RK</div>
+                        <div class="flex-1">
+                            <div class="h-2 w-24 bg-neutral-800 rounded-full mb-1"></div>
+                            <div class="h-2 w-16 bg-neutral-700/50 rounded-full"></div>
+                        </div>
+                        <button class="bg-emerald-500 text-neutral-950 text-[10px] font-black uppercase px-3 py-1.5 rounded-sm">
+                            Reply
+                        </button>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between p-4 bg-neutral-950/20 border border-neutral-800/50 rounded-lg opacity-60">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-neutral-800 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-neutral-600">forum</span>
+                        </div>
+                        <div>
+                            <div class="text-sm font-bold text-neutral-400">Growth Hackers HQ</div>
+                            <div class="text-xs text-neutral-600">Monitoring 2.1k msgs/day</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute bottom-0 inset-x-0 h-24 bg-gradient-to-t from-neutral-900 to-transparent"></div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- SECTION 3: STORY (RAHUL)                     -->
+<!-- ============================================ -->
+<section class="py-48 md:py-64 px-8">
+    <div class="max-w-screen-2xl mx-auto flex flex-col md:flex-row gap-16 md:gap-24">
+        <div class="hidden lg:block w-1/4">
+            <div class="sticky top-32">
+                <div class="h-1 w-12 bg-emerald-500 mb-8"></div>
+                <p class="font-label text-[14px] uppercase tracking-[0.2em] text-zinc-400 font-medium">CASE STUDY 01 — THE SIGNAL IN THE NOISE</p>
+            </div>
+        </div>
+        <div class="flex-1 max-w-[800px]">
+            <h2 class="font-headline text-5xl md:text-7xl font-black text-white leading-[1.1] mb-16 tracking-tighter">
+                A day in the life of Rahul.
+            </h2>
+            <div class="space-y-8">
+                <p class="text-[18px] leading-[1.7] text-[#D1D5DB] max-w-[600px]">
+                    Rahul is Head of Growth at a D2C brand in Bangalore. He sells premium office furniture.
+                </p>
+                <p class="text-[18px] leading-[1.7] text-[#D1D5DB] max-w-[600px]">
+                    Every morning, he opens WhatsApp. Not to chat with friends — to work.
+                </p>
+                <p class="text-[18px] leading-[1.7] text-[#D1D5DB] max-w-[600px]">
+                    He is in 47 groups. Startup founders groups. Coworking space communities. Interior design networks. Office managers circles.
+                </p>
+                <div class="border-l-4 border-emerald-600 pl-8 py-4 max-w-[700px] mt-12 mb-24">
+                    <p class="text-2xl md:text-3xl font-headline font-bold text-white leading-tight italic">
+                        "Somewhere inside those 47 groups, right now, someone is typing: We are moving to a bigger office next month. Anyone know a good furniture vendor?"
+                    </p>
+                </div>
+                <p class="text-[18px] leading-[1.7] text-[#D1D5DB] max-w-[600px]">That message is worth <span style="color: #D4A853; font-weight: 700;">Rs 3 lakhs</span> to Rahul.</p>
+                <p class="text-[18px] leading-[1.7] font-bold text-white max-w-[600px]">
+                    But Rahul will never see it.
+                </p>
+                <p class="text-[18px] leading-[1.7] text-[#D1D5DB] max-w-[600px]">
+                    Because by the time he scrolls through the first 6 groups, he is already 40 minutes in, late for a meeting, and has found nothing but good-morning messages and forwards.
+                </p>
+                <p class="font-headline text-4xl md:text-5xl font-extrabold text-emerald-600 pt-12">
+                    Until now.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- SECTION 4: HOW IT WORKS                      -->
+<!-- ============================================ -->
+<section id="how-it-works" class="pt-24 pb-0">
+    <header class="max-w-7xl mx-auto px-8 mb-24">
+        <h2 class="font-headline text-6xl md:text-8xl font-extrabold tracking-tighter max-w-4xl text-white">
+            Four steps. <br/>Zero manual work.
+        </h2>
+        <p class="mt-8 text-[22px] font-body text-[#B0B0B0] max-w-[600px] leading-relaxed">From discovery to outreach — here is how FindMyICP turns WhatsApp noise into qualified leads.</p>
+    </header>
+    <div class="max-w-7xl mx-auto px-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 py-24 border-t border-white/10 group">
+            <div class="md:col-span-4 mb-8 md:mb-0">
+                <span class="font-headline text-8xl md:text-[10rem] font-black leading-none text-emerald-600 opacity-80 group-hover:opacity-100 transition-opacity duration-500">01</span>
+            </div>
+            <div class="md:col-span-8 flex flex-col justify-center max-w-2xl">
+                <h3 class="font-headline text-3xl md:text-4xl font-bold text-white mb-6">Discover</h3>
+                <p class="text-zinc-400 text-xl md:text-2xl font-light leading-[1.75]">
+                    Tell the AI what you sell and who you sell to. It searches the internet for every relevant WhatsApp community and scores each one for quality. <span class="text-white">Most users discover 100-300 groups they did not know existed.</span>
+                </p>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-12 py-24 border-t border-white/10 group">
+            <div class="md:col-span-4 mb-8 md:mb-0">
+                <span class="font-headline text-8xl md:text-[10rem] font-black leading-none text-emerald-600 opacity-80 group-hover:opacity-100 transition-opacity duration-500">02</span>
+            </div>
+            <div class="md:col-span-8 flex flex-col justify-center max-w-2xl">
+                <h3 class="font-headline text-3xl md:text-4xl font-bold text-white mb-6">Join</h3>
+                <p class="text-zinc-400 text-xl md:text-2xl font-light leading-[1.75]">
+                    Pick the groups you want. FindMyICP schedules and joins them automatically, with <span class="text-white">smart delays and human-like patterns</span> so your number stays safe.
+                </p>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-12 py-24 border-t border-white/10 group">
+            <div class="md:col-span-4 mb-8 md:mb-0">
+                <span class="font-headline text-8xl md:text-[10rem] font-black leading-none text-emerald-600 opacity-80 group-hover:opacity-100 transition-opacity duration-500">03</span>
+            </div>
+            <div class="md:col-span-8 flex flex-col justify-center max-w-2xl">
+                <h3 class="font-headline text-3xl md:text-4xl font-bold text-white mb-6">Monitor</h3>
+                <p class="text-zinc-400 text-xl md:text-2xl font-light leading-[1.75]">
+                    AI reads every message across all your groups — 24/7. It identifies buying signals, pain points, competitor mentions, and trending topics. <span class="text-white">You get the insight. Not the noise.</span>
+                </p>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-12 py-24 border-t border-white/10 group">
+            <div class="md:col-span-4 mb-8 md:mb-0">
+                <span class="font-headline text-8xl md:text-[10rem] font-black leading-none text-emerald-600 opacity-80 group-hover:opacity-100 transition-opacity duration-500">04</span>
+            </div>
+            <div class="md:col-span-8 flex flex-col justify-center max-w-2xl">
+                <h3 class="font-headline text-3xl md:text-4xl font-bold text-white mb-6">Act</h3>
+                <p class="text-zinc-400 text-xl md:text-2xl font-light leading-[1.75]">
+                    When a signal fires, you know exactly who said what, in which group, and when. Reach out with context. <span class="text-white font-medium italic underline decoration-emerald-600 underline-offset-8">That is not cold outreach — that is perfect timing.</span>
+                </p>
+            </div>
+        </div>
+        <div class="border-t border-white/10 w-full"></div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- SECTION 5: FEATURES                          -->
+<!-- ============================================ -->
+<section class="w-full py-[120px] px-8 md:px-12 lg:px-24 max-w-7xl mx-auto overflow-hidden">
+    <header class="mb-[140px] text-left">
+        <h2 class="font-headline font-bold text-5xl md:text-6xl mb-8 tracking-tight text-white">
+            Everything you need. Nothing you don't.
+        </h2>
+        <p class="font-body text-neutral-400 text-2xl max-w-[600px] leading-relaxed">
+            Built for growth teams who live on WhatsApp. Every feature designed to save you hours and surface opportunities you would have missed.
+        </p>
+    </header>
+    <div class="space-y-[140px]">
+        <!-- Feature 1: Discovery -->
+        <div class="w-full">
+            <div class="max-w-[700px] mb-12">
+                <h3 class="font-headline font-bold text-[28px] text-white mb-4">Discovery Engine</h3>
+                <p class="text-neutral-400 text-[18px]">
+                    Scan thousands of WhatsApp communities instantly to find where your ICP is hiding. No more manual scrolling through endless group lists.
+                </p>
+            </div>
+            <div class="mockup-container w-[90%] h-[350px] md:h-[400px] rounded-[4px] p-8 overflow-hidden relative">
+                <div class="w-full overflow-x-auto">
+                    <table class="w-full text-left font-label text-[16px] border-separate border-spacing-y-4">
+                        <thead>
+                            <tr class="text-neutral-500 font-medium">
+                                <th class="pb-2 px-4">Group Name</th>
+                                <th class="pb-2 px-4 text-center">Members</th>
+                                <th class="pb-2 px-4 text-center">Quality Score</th>
+                                <th class="pb-2 px-4">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-neutral-300">
+                            <tr class="bg-neutral-900/50">
+                                <td class="py-4 px-4 font-bold border-l-2 border-emerald-500">SaaS Founders India</td>
+                                <td class="py-4 px-4 text-center">2,847</td>
+                                <td class="py-4 px-4 text-center"><span class="text-emerald-500 bg-emerald-500/10 px-3 py-1 rounded-full">8.5</span></td>
+                                <td class="py-4 px-4"><span class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-emerald-500"></div> Monitoring</span></td>
+                            </tr>
+                            <tr class="bg-neutral-900/50">
+                                <td class="py-4 px-4 font-bold border-l-2 border-emerald-500">D2C Growth Network</td>
+                                <td class="py-4 px-4 text-center">1,203</td>
+                                <td class="py-4 px-4 text-center"><span class="text-emerald-500 bg-emerald-500/10 px-3 py-1 rounded-full">7.8</span></td>
+                                <td class="py-4 px-4"><span class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-emerald-500"></div> Monitoring</span></td>
+                            </tr>
+                            <tr class="bg-neutral-900/50">
+                                <td class="py-4 px-4 font-bold border-l-2 border-emerald-500">Startup CEOs Bangalore</td>
+                                <td class="py-4 px-4 text-center">956</td>
+                                <td class="py-4 px-4 text-center"><span class="text-emerald-500 bg-emerald-500/10 px-3 py-1 rounded-full">9.1</span></td>
+                                <td class="py-4 px-4"><span class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-emerald-500"></div> Monitoring</span></td>
+                            </tr>
+                            <tr class="bg-neutral-900/50 opacity-60">
+                                <td class="py-4 px-4 font-bold border-l-2 border-amber-500">E-commerce Sellers Hub</td>
+                                <td class="py-4 px-4 text-center">3,412</td>
+                                <td class="py-4 px-4 text-center"><span class="text-amber-500 bg-amber-500/10 px-3 py-1 rounded-full">6.2</span></td>
+                                <td class="py-4 px-4"><span class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-neutral-600"></div> Queued</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <!-- Feature 2: Monitoring -->
+        <div class="w-full">
+            <div class="max-w-[700px] mb-12">
+                <h3 class="font-headline font-bold text-[28px] text-white mb-4">Intent Monitoring</h3>
+                <p class="text-neutral-400 text-[18px]">
+                    Listen to conversations in real-time. Our AI categorizes every message into actionable buying signals and competitor mentions automatically.
+                </p>
+            </div>
+            <div class="mockup-container w-[90%] h-[350px] md:h-[400px] rounded-[4px] p-8 overflow-hidden relative">
+                <div class="space-y-6">
+                    <div class="bg-neutral-900/40 p-5 rounded border border-neutral-800 flex items-start justify-between">
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 rounded-full bg-emerald-600 flex items-center justify-center font-bold text-sm">PS</div>
+                            <div>
+                                <div class="flex items-center gap-2 mb-1">
+                                    <span class="text-white font-bold">Priya Shah</span>
+                                    <span class="text-neutral-500 text-xs">• SaaS Founders India</span>
+                                    <span class="text-neutral-500 text-xs">2m ago</span>
+                                </div>
+                                <p class="text-neutral-300">We are evaluating CRM tools for our team of 50. Has anyone used...</p>
+                            </div>
+                        </div>
+                        <span class="text-[10px] font-bold tracking-widest uppercase bg-emerald-500/10 text-emerald-500 px-3 py-1 rounded border border-emerald-500/20 whitespace-nowrap">BUYING SIGNAL</span>
+                    </div>
+                    <div class="bg-neutral-900/40 p-5 rounded border border-neutral-800 flex items-start justify-between">
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 rounded-full bg-neutral-700 flex items-center justify-center font-bold text-sm">AV</div>
+                            <div>
+                                <div class="flex items-center gap-2 mb-1">
+                                    <span class="text-white font-bold">Amit Verma</span>
+                                    <span class="text-neutral-500 text-xs">• D2C Growth Network</span>
+                                    <span class="text-neutral-500 text-xs">15m ago</span>
+                                </div>
+                                <p class="text-neutral-300">Just switched from Zoho to HubSpot. The migration process was quite smooth...</p>
+                            </div>
+                        </div>
+                        <span class="text-[10px] font-bold tracking-widest uppercase bg-amber-500/10 text-amber-500 px-3 py-1 rounded border border-amber-500/20 whitespace-nowrap">COMPETITOR MENTION</span>
+                    </div>
+                </div>
+                <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-[#141414] to-transparent pointer-events-none"></div>
+            </div>
+        </div>
+        <!-- Feature 3: Signal Detection -->
+        <div class="w-full">
+            <div class="max-w-[700px] mb-12">
+                <h3 class="font-headline font-bold text-[28px] text-white mb-4">Signal Detection</h3>
+                <p class="text-neutral-400 text-[18px]">
+                    High-precision alerts for your sales team. We analyze context, seniority, and urgency to ensure you only chase the highest-value leads.
+                </p>
+            </div>
+            <div class="mockup-container w-[90%] h-[350px] md:h-[400px] rounded-[4px] flex items-center justify-center p-8">
+                <div class="bg-neutral-900 border border-neutral-800 rounded-lg p-8 w-full max-w-lg shadow-2xl">
+                    <div class="flex items-center justify-between mb-8">
+                        <div class="flex items-center gap-3">
+                            <div class="w-3 h-3 rounded-full bg-emerald-500"></div>
+                            <h4 class="font-headline font-bold text-xl">New Buying Signal Detected</h4>
+                        </div>
+                        <span class="material-symbols-outlined text-neutral-500">notifications</span>
+                    </div>
+                    <div class="mb-8">
+                        <p class="text-lg text-neutral-300 leading-relaxed">
+                            <span class="text-white font-bold">Priya Shah</span> in <span class="text-emerald-500">SaaS Founders India</span> is looking for a CRM solution for a 50-person team.
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-6 mb-8 py-4 border-y border-neutral-800">
+                        <div>
+                            <p class="text-[10px] uppercase tracking-widest text-neutral-500 mb-1">Confidence</p>
+                            <p class="text-emerald-500 font-bold text-xl">92%</p>
+                        </div>
+                        <div class="w-px h-10 bg-neutral-800"></div>
+                        <div>
+                            <p class="text-[10px] uppercase tracking-widest text-neutral-500 mb-1">Detected</p>
+                            <p class="text-neutral-300 font-bold text-xl">2 min ago</p>
+                        </div>
+                    </div>
+                    <button class="w-full py-4 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded transition-colors flex items-center justify-center gap-2">
+                        View Context
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Feature 4: Enrichment -->
+        <div class="w-full">
+            <div class="max-w-[700px] mb-12">
+                <h3 class="font-headline font-bold text-[28px] text-white mb-4">Contact Enrichment</h3>
+                <p class="text-neutral-400 text-[18px]">
+                    Turn a WhatsApp ID into a full professional profile. Get verified emails, phone numbers, and LinkedIn URLs without leaving the platform.
+                </p>
+            </div>
+            <div class="mockup-container w-[90%] h-[350px] md:h-[400px] rounded-[4px] flex items-center justify-center p-8">
+                <div class="bg-neutral-900 border border-neutral-800 rounded p-1 w-full max-w-md">
+                    <div class="bg-neutral-950 p-6 rounded">
+                        <div class="flex items-start justify-between mb-8">
+                            <div class="flex items-center gap-4">
+                                <div class="w-16 h-16 rounded-lg bg-emerald-950 flex items-center justify-center font-bold text-emerald-500 text-2xl border border-emerald-500/20">PS</div>
+                                <div>
+                                    <h4 class="text-white font-bold text-xl mb-1">Priya Shah</h4>
+                                    <p class="text-neutral-400">CTO at TechScale</p>
+                                </div>
+                            </div>
+                            <span class="bg-emerald-500/10 text-emerald-500 text-[10px] font-bold px-3 py-1 rounded border border-emerald-500/20 uppercase tracking-widest flex items-center gap-2">
+                                <span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+                                Enriched
+                            </span>
+                        </div>
+                        <div class="space-y-4 mb-8">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-neutral-500 text-lg">mail</span>
+                                <span class="text-neutral-300">priya@techscale.in</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-neutral-500 text-lg">call</span>
+                                <span class="text-neutral-300">+91 98xxx xxxxx</span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <p class="text-[10px] uppercase tracking-widest text-neutral-500">Mutual Communities</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-neutral-800 text-neutral-300 text-xs px-3 py-1.5 rounded">SaaS Founders India</span>
+                                <span class="bg-neutral-800 text-neutral-300 text-xs px-3 py-1.5 rounded">Startup CEOs BLR</span>
+                                <span class="text-emerald-500 text-xs py-1.5">+ 2 mutual groups</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- SECTION 6: FINAL CTA                         -->
+<!-- ============================================ -->
+<section id="waitlist" class="bg-[#111111] pt-32 pb-16 px-8 overflow-hidden relative">
+    <div class="max-w-4xl mx-auto text-center relative z-10">
+        <h2 class="font-headline text-5xl md:text-7xl font-black text-white leading-tight tracking-tighter mb-8">
+            The conversations are happening. <span class="text-emerald-500 italic block md:inline">With or without you.</span>
+        </h2>
+        <p class="font-body text-neutral-400 text-lg md:text-xl leading-relaxed max-w-2xl mx-auto mb-12">
+            Every day, thousands of messages fly through WhatsApp groups in your industry. Buying signals. Pain points. Competitor complaints. Right now, someone is describing the exact problem your product solves.
+        </p>
+        <div class="flex flex-col items-center gap-6">
+            <button class="bg-emerald-600 hover:bg-emerald-500 text-white font-headline font-bold text-[18px] px-[56px] py-[18px] rounded-[4px] transition-all active:scale-95">
+                Join the Waitlist
+            </button>
+            <p class="font-label text-neutral-500 text-sm tracking-widest uppercase">
+                Early access is free. Limited spots.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- SECTION 7: FOOTER                            -->
+<!-- ============================================ -->
+<div class="max-w-4xl mx-auto text-center mb-8 px-8">
+    <p class="font-body text-[12px] text-neutral-500 uppercase tracking-widest mb-4">
+        Built in Bangalore. For growth teams across India.
+    </p>
+    <div class="h-px bg-[#222222] w-full"></div>
+</div>
+<footer class="bg-[#0A0A0A] border-t border-neutral-900 pt-12 pb-12">
+    <div class="max-w-screen-2xl mx-auto px-8">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-8 mb-12">
+            <div class="flex flex-col items-center md:items-start gap-2">
+                <div class="text-2xl font-black text-white font-headline tracking-tighter">
+                    FindMyICP
+                </div>
+                <p class="font-body text-neutral-500 text-sm leading-relaxed">
+                    WhatsApp Intelligence for Growth Teams.
+                </p>
+            </div>
+            <div class="flex gap-8">
+                <a class="font-body text-neutral-400 hover:text-white transition-colors text-sm" href="#">Privacy</a>
+                <a class="font-body text-neutral-400 hover:text-white transition-colors text-sm" href="#">Contact</a>
+                <a class="font-body text-neutral-400 hover:text-white transition-colors text-sm" href="#">Twitter</a>
+            </div>
+        </div>
+        <div class="pt-12 border-t border-neutral-900 text-center md:text-left">
+            <p class="font-body text-xs text-neutral-600 uppercase tracking-widest">
+                © 2026 FindMyICP. All rights reserved.
+            </p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
